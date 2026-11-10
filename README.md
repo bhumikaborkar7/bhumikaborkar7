@@ -29,15 +29,20 @@
 ![](https://github-readme-stats.shion.dev/api?username=bhumikaborkar7&theme=dark&hide_border=true&include_all_commits=true&show=prs_merged)<br/>
 ![](https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhumikaborkar7&theme=dark&hide_border=true&layout=compact)
+# 🔝 Top Repositories:
 
-<!--
-### 🔝 Top Contributed Repo
-Replace OWNER and REPO with the repository you contributed to, then delete the comment markers.
 
-[![Contributed Repo](https://github-readme-stats.shion.dev/api/pin/?username=OWNER&repo=REPO&theme=dark&hide_border=true)](https://github.com/OWNER/REPO)
--->
+<div align="center">
 
----
+<a href="https://github.com/akshitam18/hte-ai-assistant">
+  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=bhumikaborkar7&repo=hte-ai-assistant&theme=dark&hide_border=true" />
+</a>
+<a href="https://github.com/OWNER/REPO">
+  <img width="48%" src="https://github-readme-stats.shion.dev/api/pin/?username=OWNER&repo=REPO&theme=dark&hide_border=true" />
+</a>
+
+</div>
+
 <div align="center">
 
 [![](https://komarev.com/ghpvc/?username=bhumikaborkar7&color=blueviolet&style=flat-square)](https://visitcount.itsvg.in)
@@ -45,5 +50,3 @@ Replace OWNER and REPO with the repository you contributed to, then delete the c
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=100&section=footer" width="100%"/>
 
 </div>
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
