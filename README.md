@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:312E81,100:4F46E5&height=220&section=header&text=Bhumika%20Borkar&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=Information%20Technology%20Student%20%7C%20Developer&descAlignY=62&descSize=16&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:334155&height=200&section=header&text=Bhumika%20Borkar&fontSize=42&fontColor=E2E8F0&fontAlignY=40&desc=Information%20Technology%20Student%20%7C%20Developer&descAlignY=62&descSize=16&descColor=94A3B8" width="100%"/>
 
 </div>
 
@@ -43,9 +43,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bhumikaborkar7&show_icons=true&hide_border=true&theme=default&bg_color=F8FAFC&title_color=4F46E5&icon_color=6366F1&text_color=334155" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=bhumikaborkar7&show_icons=true&hide_border=true&bg_color=F8FAFC&title_color=334155&icon_color=475569&text_color=475569&cache_seconds=86400" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumikaborkar7&layout=compact&hide_border=true&theme=default&bg_color=F8FAFC&title_color=4F46E5&text_color=334155" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumikaborkar7&layout=compact&hide_border=true&bg_color=F8FAFC&title_color=334155&text_color=475569&cache_seconds=86400" width="48%"/>
 
 </div>
 
@@ -53,7 +53,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&hide_border=true&background=F8FAFC&ring=6366F1&fire=F59E0B&currStreakLabel=4F46E5&sideLabels=334155&dates=64748B&currStreakNum=4F46E5&sideNums=334155" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&hide_border=true&background=F8FAFC&ring=475569&fire=64748B&currStreakLabel=334155&sideLabels=475569&dates=64748B&currStreakNum=334155&sideNums=475569" width="70%"/>
 
 </div>
 
@@ -61,15 +61,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhumikaborkar7&bg_color=ffffff&color=475569&line=6366F1&point=4F46E5&area=true&hide_border=true&custom_title=Bhumika's%20Contribution%20Activity" width="100%"/>
-
-</div>
-
-## Top Contributed Repo
-
-<div align="center">
-
-<img src="https://github-contributor-stats.vercel.app/api?username=bhumikaborkar7&limit=5&theme=flat&combine_all_yearly_contributions=true" width="90%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhumikaborkar7&bg_color=F8FAFC&color=475569&line=475569&point=334155&area=true&area_color=94A3B8&hide_border=true&custom_title=Bhumika's%20Contribution%20Activity" width="100%"/>
 
 </div>
 
@@ -77,6 +69,6 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=bhumikaborkar7&icon=0&color=6366F1&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=bhumikaborkar7&icon=0&color=475569&style=flat-square"/>
 
 </div>
