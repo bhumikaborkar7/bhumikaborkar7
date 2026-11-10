@@ -14,7 +14,7 @@
 
 # 💫 About Me:
 - I'm currently working on a few projects, learning machine learning and trying to get better at problem-solving.
-- I'm looking to collaborate on open-source projects, web development and small AI/ML ideas.
+- I'm looking to collaborate on open-source projects, web development and AI/ML ideas.
 - I'm looking for help with harder DSA problems.
 - Fun fact: I'm an IT student who enjoys debugging more than I expected to.
 
