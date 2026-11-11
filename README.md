@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <b>2nd Year B.Tech IT at VJTI | Exploring Software Development | Learning DSA & AI/ML | Building projects, one commit at a time</b>
+  <b>2nd Year B.Tech IT student at VJTI | Exploring Software Development | Learning DSA & AI/ML | Building projects, one commit at a time</b>
 </p>
 
 </div>
