@@ -31,10 +31,10 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bhumikaborkar7&theme=radical" width="75%"/>
 <br/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bhumikaborkar7&theme=radical" width="37%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=bhumikaborkar7&theme=radical&utcOffset=5.5" width="37%"/>
-<br/>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bhumikaborkar7&theme=radical" width="37%"/>
-<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=radical&hide_border=true" width="37%"/>
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=radical&hide_border=true" width="50%"/>
 
 </div>
 
