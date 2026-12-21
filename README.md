@@ -27,12 +27,12 @@
 ## 📊 GitHub Summary:
 <div align="center">
 
-<img src="./profile-summary-card-output/radical/0-profile-details.svg" width="75%" alt="Profile details"/>
-<br/>
+<img src="https://ghchart.rshah.org/a855f7/bhumikaborkar7" width="85%" alt="GitHub contribution chart"/>
+<br/><br/>
 <img src="./profile-summary-card-output/radical/3-stats.svg" width="37%" alt="Stats"/>
-<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="37%" alt="Most committed languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhumikaborkar7&layout=compact&theme=radical&hide_border=true" width="37%" alt="Top languages"/>
 <br/>
-<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=radical&hide_border=true" width="50%" alt="Streak stats"/>
+<img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=radical&hide_border=true&starting_year=2026" width="50%" alt="Streak stats"/>
 
 </div>
 
