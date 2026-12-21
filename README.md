@@ -1,15 +1,9 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=170&section=header&text=Bhumika%20Borkar&fontSize=42&fontColor=FFFFFF&fontAlignY=50" width="100%"/>
-
-<a href="https://github.com/bhumikaborkar7">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=650&height=50&lines=Information+Technology+Student;Exploring+AI%2C+ML+and+Backend+Development;Open+Source+Enthusiast" alt="Typing intro" />
-</a>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=150&section=header&text=Hey%20there!%20I'm%20Bhumika%20Borkar&fontSize=32&fontColor=FFFFFF&fontAlignY=48" width="100%"/><br/>
+<a href="https://github.com/bhumikaborkar7"><img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=36&pause=1200&color=A855F7&center=true&vCenter=true&width=760&height=48&lines=Information+Technology+Student;Exploring+AI%2C+ML+and+Backend+Development;Open+Source+Enthusiast" alt="Typing intro" /></a>
 <p align="center">
   <b>2nd Year B.Tech IT student at VJTI | Exploring Software Development | Learning DSA & AI/ML | Building projects</b>
 </p>
-
 </div>
 
 ## About Me:
