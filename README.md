@@ -27,10 +27,10 @@
 ## 📊 GitHub Summary:
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bhumikaborkar7/bhumikaborkar7/main/profile-summary-card-output/radical/0-profile-details.svg" width="75%" alt="Profile details"/>
+<img src="./profile-summary-card-output/radical/0-profile-details.svg" width="75%" alt="Profile details"/>
 <br/>
-<img src="https://raw.githubusercontent.com/bhumikaborkar7/bhumikaborkar7/main/profile-summary-card-output/radical/3-stats.svg" width="37%" alt="Stats"/>
-<img src="https://raw.githubusercontent.com/bhumikaborkar7/bhumikaborkar7/main/profile-summary-card-output/radical/2-most-commit-language.svg" width="37%" alt="Most committed languages"/>
+<img src="./profile-summary-card-output/radical/3-stats.svg" width="37%" alt="Stats"/>
+<img src="./profile-summary-card-output/radical/2-most-commit-language.svg" width="37%" alt="Most committed languages"/>
 <br/>
 <img src="https://streak-stats.demolab.com/?user=bhumikaborkar7&theme=radical&hide_border=true" width="50%" alt="Streak stats"/>
 
