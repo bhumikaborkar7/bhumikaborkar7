@@ -61,8 +61,6 @@
 
 <div align="center">
 
-[![Profile views](https://komarev.com/ghpvc/?username=bhumikaborkar7&label=Profile%20views&color=A855F7&style=flat-square)](https://github.com/bhumikaborkar7)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:6366F1,100:A855F7&height=100&section=footer" width="100%"/>
 
 </div>
