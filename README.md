@@ -52,10 +52,10 @@
       </a>
     </td>
     <td valign="top" width="50%">
-      <a href="https://github.com/bhumikaborkar7/VJTI-Finds">
-       <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=bhumikaborkar7&repo=Flow-Mitra&theme=radical&hide_border=true&description_lines_count=3&cache_seconds=21600" alt="Flow-Mitra" />
-      </a>
-    </td>
+  <a href="https://github.com/bhumikaborkar7/Flow-Mitra">
+    <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=bhumikaborkar7&repo=Flow-Mitra&theme=radical&hide_border=true&description_lines_count=3&cache_seconds=21600" alt="Flow-Mitra" />
+  </a>
+</td>
   </tr>
 </table>
 
